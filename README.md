@@ -23,12 +23,14 @@ _In the Xcode menu bar, select "File" -> "Add Packages..."_
 https://github.com/kindly-ai/sdk-chat-ios
 ```
 
-#### Cocoapods
+#### CocoaPods (deprecated)
 
-You can also use CocoaPods to install the Kindly SDK. Add the following line to your `Podfile`:
+CocoaPods is deprecated for the Kindly SDK and is no longer maintained or supported. 3.0.18 is the last version on CocoaPods trunk, newer releases are published through Swift Package Manager only. Use Swift Package Manager for new projects.
+
+If your project still depends on CocoaPods, you can install a newer release straight from its tag. Replace `X.Y.Z` with the version you want:
 
 ```ruby
-pod 'Kindly', '~> 3.0'
+pod 'Kindly', :git => 'https://github.com/kindly-ai/sdk-chat-ios.git', :tag => 'X.Y.Z'
 ```
 
 ## Usage
