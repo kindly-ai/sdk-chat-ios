@@ -9,6 +9,7 @@ import CommonCrypto
 import Contacts
 import CoreGraphics
 import CoreLocation
+import CryptoKit
 import DeveloperToolsSupport
 import Foundation
 import ImageIO

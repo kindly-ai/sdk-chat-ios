@@ -22,15 +22,15 @@
 		</data>
 		<key>Info.plist</key>
 		<data>
-		zh84OBsB5OhyCLbhFuFv0tsQ1K8=
+		yAnIQV2bM5vlRDrtKR4pqkDLGQU=
 		</data>
 		<key>Modules/Kindly.swiftmodule/arm64-apple-ios.abi.json</key>
 		<data>
-		0Iq7FrNf7vlpf0/RW1+sefjQAFw=
+		XkFGwpWwoRjf+//AL4hCaLaPbtQ=
 		</data>
 		<key>Modules/Kindly.swiftmodule/arm64-apple-ios.private.swiftinterface</key>
 		<data>
-		fqgiCRufOr0k56BfXg7WpsTsL1U=
+		E+wO52faqzqQhIbkhFn4cgCVp5c=
 		</data>
 		<key>Modules/Kindly.swiftmodule/arm64-apple-ios.swiftdoc</key>
 		<data>
@@ -38,7 +38,7 @@
 		</data>
 		<key>Modules/Kindly.swiftmodule/arm64-apple-ios.swiftinterface</key>
 		<data>
-		DUdbCf5IYVJXKbksSpX2trP954Y=
+		lQBdBHBFRDg0qiceDgDz9nfFzjY=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
@@ -83,14 +83,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			tEP5SUouJ6kAKF/8+86QG0kbepnY5iS14wwvLz5Gl24=
+			N585NrGxzWr1YEc9eIgR+u3WdaoGw7TBO8dhC8zbETI=
 			</data>
 		</dict>
 		<key>Modules/Kindly.swiftmodule/arm64-apple-ios.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			/yBSdqifaw9KptDTHxNX3AaVmgK+7sls8vuX5a6yiBw=
+			75PlSzGcmYNulZ3Sqe6pCQWzmeBNXomsX1XHaMLjhCw=
 			</data>
 		</dict>
 		<key>Modules/Kindly.swiftmodule/arm64-apple-ios.swiftdoc</key>
@@ -104,7 +104,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			kopJ9c7e5Tq3dzIOjt+e7xvG1ygH8Z0U2qRoMwEjIEA=
+			xVt3EYd6wAsFaPWf0XWFgbpwriLbO7wMn3wsShPFEIY=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>

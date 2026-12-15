@@ -22,15 +22,15 @@
 		</data>
 		<key>Info.plist</key>
 		<data>
-		Mbdq9ZiZ1W9R21yozYiI0a3ZULI=
+		1laAX8RDyxlAjqEZmElLZu9Yj8g=
 		</data>
 		<key>Modules/Kindly.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<data>
-		8CXE2+uNpJBTJAaqYfp6oMpTDhg=
+		Nw7gh91XdWfxSILKZ6P5bvVP5NQ=
 		</data>
 		<key>Modules/Kindly.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		Qds8TjSRBHS+XiDyhl4+k7emAO4=
+		beQFbr1njdvhFcyimQuNgW+WY6o=
 		</data>
 		<key>Modules/Kindly.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<data>
@@ -38,15 +38,15 @@
 		</data>
 		<key>Modules/Kindly.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		3Xa6xoXNVNVH25i/tJvLs1QRfRU=
+		pV1/7/mRbzqzymobSJJ/lToEbCw=
 		</data>
 		<key>Modules/Kindly.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<data>
-		8CXE2+uNpJBTJAaqYfp6oMpTDhg=
+		Nw7gh91XdWfxSILKZ6P5bvVP5NQ=
 		</data>
 		<key>Modules/Kindly.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		WeYGGt12jzYHTPAhgh0zlwry5Sk=
+		DgAWFTQVMCkohuT31Hqc43jOu0Q=
 		</data>
 		<key>Modules/Kindly.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<data>
@@ -54,7 +54,7 @@
 		</data>
 		<key>Modules/Kindly.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		UbbcCohGz+S3MKvyXm9y53fmKFs=
+		hyHB4xdwkIaFosOhzBIlMy3VYZU=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
@@ -99,14 +99,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			t9oOU/5jQ/tFll1odbxsC1Fpjb6hItF0FnuuvUXIZJU=
+			C5q5Mbx74EpTLQFw9sisSrrA5cmgjDqW4bJYNVzNAOY=
 			</data>
 		</dict>
 		<key>Modules/Kindly.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			vqJ0sNHQPWLqg0OdIoWIcSMJ3CTZpLkmkaASMAANIkY=
+			4IFdKW6qTx1Aysc8tk9iL0LfCRW9E5Llv/ymyCP6RYs=
 			</data>
 		</dict>
 		<key>Modules/Kindly.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
@@ -120,21 +120,21 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			CyAhndew06Q8/0ezE08fWt8q3ItPhW7694EST8VKUrw=
+			zTjMmPBjvjIITEKWywyVOWatjeOefEMAG2hNRH3Jfzc=
 			</data>
 		</dict>
 		<key>Modules/Kindly.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			t9oOU/5jQ/tFll1odbxsC1Fpjb6hItF0FnuuvUXIZJU=
+			C5q5Mbx74EpTLQFw9sisSrrA5cmgjDqW4bJYNVzNAOY=
 			</data>
 		</dict>
 		<key>Modules/Kindly.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			97mvn+opABjho7+81yzLaFDmpdW24XEQF7EIV1RSsmU=
+			KWqF4MfJLtwOFQNE6oZh8SoA0RzCER9krd3J/8Msw8Q=
 			</data>
 		</dict>
 		<key>Modules/Kindly.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
@@ -148,7 +148,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			YANvSPSI6I/IBsCMNjtPFvPGIK0VCwHBSpF0cAo1FAs=
+			vvQYAy9pP0BOSfdYQw5v+s/LtzvGlTDxxg6EtIZUuJ8=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>
