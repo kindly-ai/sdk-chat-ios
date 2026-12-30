@@ -28159,7 +28159,7 @@
       "kind": "StringLiteral",
       "offset": 2426,
       "length": 8,
-      "value": "\"3.0.19\""
+      "value": "\"3.0.20\""
     },
     {
       "filePath": "\/Users\/runner\/work\/sdk-chat-ios-sources\/sdk-chat-ios-sources\/Kindly\/Sources\/Core\/Config\/RuntimeEnvironmentOverride.swift",
@@ -29991,21 +29991,21 @@
     {
       "filePath": "\/Users\/runner\/work\/sdk-chat-ios-sources\/sdk-chat-ios-sources\/Kindly\/Sources\/Core\/Sentry\/SentryHelper.swift",
       "kind": "FloatLiteral",
-      "offset": 3003,
+      "offset": 2938,
       "length": 3,
       "value": "5.0"
     },
     {
       "filePath": "\/Users\/runner\/work\/sdk-chat-ios-sources\/sdk-chat-ios-sources\/Kindly\/Sources\/Core\/Sentry\/SentryHelper.swift",
       "kind": "Array",
-      "offset": 7741,
+      "offset": 7121,
       "length": 598,
       "value": "[-999, -1001, -1003, -1004, -1005, -1009, -1200, -1202]"
     },
     {
       "filePath": "\/Users\/runner\/work\/sdk-chat-ios-sources\/sdk-chat-ios-sources\/Kindly\/Sources\/Core\/Sentry\/SentryHelper.swift",
       "kind": "Array",
-      "offset": 8398,
+      "offset": 7778,
       "length": 439,
       "value": "[9, 32, 42, 53, 54, 57, 60, 89]"
     },
@@ -30047,70 +30047,364 @@
     {
       "filePath": "\/Users\/runner\/work\/sdk-chat-ios-sources\/sdk-chat-ios-sources\/Kindly\/Sources\/Core\/Sentry\/KindlyErrorReporter.swift",
       "kind": "Dictionary",
-      "offset": 1663,
+      "offset": 1811,
       "length": 3,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/runner\/work\/sdk-chat-ios-sources\/sdk-chat-ios-sources\/Kindly\/Sources\/Core\/Sentry\/KindlyErrorReporter.swift",
       "kind": "Dictionary",
-      "offset": 1705,
+      "offset": 1853,
       "length": 3,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/runner\/work\/sdk-chat-ios-sources\/sdk-chat-ios-sources\/Kindly\/Sources\/Core\/Sentry\/KindlyErrorReporter.swift",
       "kind": "Dictionary",
-      "offset": 1759,
+      "offset": 1907,
       "length": 3,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/runner\/work\/sdk-chat-ios-sources\/sdk-chat-ios-sources\/Kindly\/Sources\/Core\/Sentry\/KindlyErrorReporter.swift",
       "kind": "StringLiteral",
-      "offset": 7761,
+      "offset": 7507,
       "length": 12,
       "value": "\"kindly.ios\""
     },
     {
       "filePath": "\/Users\/runner\/work\/sdk-chat-ios-sources\/sdk-chat-ios-sources\/Kindly\/Sources\/Core\/Sentry\/KindlyErrorReporter.swift",
+      "kind": "StringLiteral",
+      "offset": 8204,
+      "length": 3,
+      "value": "\".\""
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/sdk-chat-ios-sources\/sdk-chat-ios-sources\/Kindly\/Sources\/Core\/Sentry\/KindlyErrorReporter.swift",
+      "kind": "StringLiteral",
+      "offset": 8213,
+      "length": 3,
+      "value": "\".\""
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/sdk-chat-ios-sources\/sdk-chat-ios-sources\/Kindly\/Sources\/Core\/Sentry\/KindlyErrorReporter.swift",
+      "kind": "StringLiteral",
+      "offset": 18961,
+      "length": 12,
+      "value": "\"[Filtered]\""
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/sdk-chat-ios-sources\/sdk-chat-ios-sources\/Kindly\/Sources\/Core\/Sentry\/KindlyErrorReporter.swift",
       "kind": "IntegerLiteral",
-      "offset": 18861,
+      "offset": 19067,
+      "length": 1,
+      "value": "4"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/sdk-chat-ios-sources\/sdk-chat-ios-sources\/Kindly\/Sources\/Core\/Sentry\/KindlyErrorReporter.swift",
+      "kind": "StringLiteral",
+      "offset": 19189,
+      "length": 20,
+      "value": "\"\\t\\n\\x0B\\f\\r \""
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/sdk-chat-ios-sources\/sdk-chat-ios-sources\/Kindly\/Sources\/Core\/Sentry\/KindlyErrorReporter.swift",
+      "kind": "StringLiteral",
+      "offset": 19430,
+      "length": 51,
+      "value": "\"(https?:\/\/[^\""
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/sdk-chat-ios-sources\/sdk-chat-ios-sources\/Kindly\/Sources\/Core\/Sentry\/KindlyErrorReporter.swift",
+      "kind": "StringLiteral",
+      "offset": 19451,
+      "length": 1,
+      "value": "\"\"'?#]*)([?#])[^\""
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/sdk-chat-ios-sources\/sdk-chat-ios-sources\/Kindly\/Sources\/Core\/Sentry\/KindlyErrorReporter.swift",
+      "kind": "StringLiteral",
+      "offset": 19475,
+      "length": 1,
+      "value": "\"\"']*\""
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/sdk-chat-ios-sources\/sdk-chat-ios-sources\/Kindly\/Sources\/Core\/Sentry\/KindlyErrorReporter.swift",
+      "kind": "StringLiteral",
+      "offset": 19485,
+      "length": 59,
+      "value": "\"eyJ[A-Za-z0-9_-]{5,}\\.[A-Za-z0-9_-]{5,}\\.[A-Za-z0-9_-]*\""
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/sdk-chat-ios-sources\/sdk-chat-ios-sources\/Kindly\/Sources\/Core\/Sentry\/KindlyErrorReporter.swift",
+      "kind": "StringLiteral",
+      "offset": 19548,
+      "length": 56,
+      "value": "\"[Bb][Ee][Aa][Rr][Ee][Rr][\""
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/sdk-chat-ios-sources\/sdk-chat-ios-sources\/Kindly\/Sources\/Core\/Sentry\/KindlyErrorReporter.swift",
+      "kind": "StringLiteral",
+      "offset": 19582,
+      "length": 1,
+      "value": "\"]+[A-Za-z0-9._~+\/=-]+\""
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/sdk-chat-ios-sources\/sdk-chat-ios-sources\/Kindly\/Sources\/Core\/Sentry\/KindlyErrorReporter.swift",
+      "kind": "StringLiteral",
+      "offset": 19608,
+      "length": 49,
+      "value": "\"[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\\.[A-Za-z]{2,}\""
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/sdk-chat-ios-sources\/sdk-chat-ios-sources\/Kindly\/Sources\/Core\/Sentry\/KindlyErrorReporter.swift",
+      "kind": "StringLiteral",
+      "offset": 19661,
+      "length": 49,
+      "value": "\"(?<![A-Za-z0-9])[0-9A-Fa-f]{32,}(?![A-Za-z0-9])\""
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/sdk-chat-ios-sources\/sdk-chat-ios-sources\/Kindly\/Sources\/Core\/Sentry\/KindlyErrorReporter.swift",
+      "kind": "StringLiteral",
+      "offset": 19714,
+      "length": 47,
+      "value": "\"(?<![0-9])[0-9](?:[ -]?[0-9]){12,18}(?![0-9])\""
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/sdk-chat-ios-sources\/sdk-chat-ios-sources\/Kindly\/Sources\/Core\/Sentry\/KindlyErrorReporter.swift",
+      "kind": "StringLiteral",
+      "offset": 19765,
+      "length": 70,
+      "value": "\"(?<![A-Za-z0-9:.\/])\\+?[0-9](?:[ ()-]?[0-9]){8,14}(?![A-Za-z0-9:.\/])\""
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/sdk-chat-ios-sources\/sdk-chat-ios-sources\/Kindly\/Sources\/Core\/Sentry\/KindlyErrorReporter.swift",
+      "kind": "StringLiteral",
+      "offset": 21604,
+      "length": 104,
+      "value": "\"(?:\\G|(?<![^\""
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/sdk-chat-ios-sources\/sdk-chat-ios-sources\/Kindly\/Sources\/Core\/Sentry\/KindlyErrorReporter.swift",
+      "kind": "StringLiteral",
+      "offset": 21626,
+      "length": 1,
+      "value": "\"\"']))(?>([^\""
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/sdk-chat-ios-sources\/sdk-chat-ios-sources\/Kindly\/Sources\/Core\/Sentry\/KindlyErrorReporter.swift",
+      "kind": "StringLiteral",
+      "offset": 21646,
+      "length": 1,
+      "value": "\"\"']*?)(https?:\/\/))([^\""
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/sdk-chat-ios-sources\/sdk-chat-ios-sources\/Kindly\/Sources\/Core\/Sentry\/KindlyErrorReporter.swift",
+      "kind": "StringLiteral",
+      "offset": 21676,
+      "length": 1,
+      "value": "\"\"'?#]*+)([?#])[^\""
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/sdk-chat-ios-sources\/sdk-chat-ios-sources\/Kindly\/Sources\/Core\/Sentry\/KindlyErrorReporter.swift",
+      "kind": "StringLiteral",
+      "offset": 21701,
+      "length": 1,
+      "value": "\"\"']*+\""
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/sdk-chat-ios-sources\/sdk-chat-ios-sources\/Kindly\/Sources\/Core\/Sentry\/KindlyErrorReporter.swift",
+      "kind": "IntegerLiteral",
+      "offset": 21731,
+      "length": 1,
+      "value": "1"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/sdk-chat-ios-sources\/sdk-chat-ios-sources\/Kindly\/Sources\/Core\/Sentry\/KindlyErrorReporter.swift",
+      "kind": "IntegerLiteral",
+      "offset": 21737,
+      "length": 1,
+      "value": "4"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/sdk-chat-ios-sources\/sdk-chat-ios-sources\/Kindly\/Sources\/Core\/Sentry\/KindlyErrorReporter.swift",
+      "kind": "StringLiteral",
+      "offset": 21886,
+      "length": 101,
+      "value": "\"(?<![A-Za-z0-9_-])(?>([A-Za-z0-9_-]*?)eyJ)[A-Za-z0-9_-]{5,}+\\.[A-Za-z0-9_-]{5,}+\\.[A-Za-z0-9_-]*+\""
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/sdk-chat-ios-sources\/sdk-chat-ios-sources\/Kindly\/Sources\/Core\/Sentry\/KindlyErrorReporter.swift",
+      "kind": "IntegerLiteral",
+      "offset": 22022,
+      "length": 1,
+      "value": "1"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/sdk-chat-ios-sources\/sdk-chat-ios-sources\/Kindly\/Sources\/Core\/Sentry\/KindlyErrorReporter.swift",
+      "kind": "IntegerLiteral",
+      "offset": 22205,
+      "length": 1,
+      "value": "2"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/sdk-chat-ios-sources\/sdk-chat-ios-sources\/Kindly\/Sources\/Core\/Sentry\/KindlyErrorReporter.swift",
+      "kind": "StringLiteral",
+      "offset": 22219,
+      "length": 20,
+      "value": "\"Bearer \""
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/sdk-chat-ios-sources\/sdk-chat-ios-sources\/Kindly\/Sources\/Core\/Sentry\/KindlyErrorReporter.swift",
+      "kind": "StringLiteral",
+      "offset": 22238,
+      "length": 4,
+      "value": "\"\""
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/sdk-chat-ios-sources\/sdk-chat-ios-sources\/Kindly\/Sources\/Core\/Sentry\/KindlyErrorReporter.swift",
+      "kind": "StringLiteral",
+      "offset": 22426,
+      "length": 79,
+      "value": "\"(?:\\G|(?<![A-Za-z0-9._%+-]))[A-Za-z0-9._%+-]++@[A-Za-z0-9.-]+\\.[A-Za-z]{2,}\""
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/sdk-chat-ios-sources\/sdk-chat-ios-sources\/Kindly\/Sources\/Core\/Sentry\/KindlyErrorReporter.swift",
+      "kind": "IntegerLiteral",
+      "offset": 22578,
+      "length": 1,
+      "value": "4"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/sdk-chat-ios-sources\/sdk-chat-ios-sources\/Kindly\/Sources\/Core\/Sentry\/KindlyErrorReporter.swift",
+      "kind": "IntegerLiteral",
+      "offset": 22691,
+      "length": 1,
+      "value": "5"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/sdk-chat-ios-sources\/sdk-chat-ios-sources\/Kindly\/Sources\/Core\/Sentry\/KindlyErrorReporter.swift",
+      "kind": "IntegerLiteral",
+      "offset": 22829,
+      "length": 1,
+      "value": "6"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/sdk-chat-ios-sources\/sdk-chat-ios-sources\/Kindly\/Sources\/Core\/Sentry\/KindlyErrorReporter.swift",
+      "kind": "IntegerLiteral",
+      "offset": 23024,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/sdk-chat-ios-sources\/sdk-chat-ios-sources\/Kindly\/Sources\/Core\/Sentry\/KindlyErrorReporter.swift",
+      "kind": "IntegerLiteral",
+      "offset": 23058,
+      "length": 1,
+      "value": "1"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/sdk-chat-ios-sources\/sdk-chat-ios-sources\/Kindly\/Sources\/Core\/Sentry\/KindlyErrorReporter.swift",
+      "kind": "IntegerLiteral",
+      "offset": 23086,
+      "length": 1,
+      "value": "2"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/sdk-chat-ios-sources\/sdk-chat-ios-sources\/Kindly\/Sources\/Core\/Sentry\/KindlyErrorReporter.swift",
+      "kind": "IntegerLiteral",
+      "offset": 23138,
+      "length": 1,
+      "value": "1"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/sdk-chat-ios-sources\/sdk-chat-ios-sources\/Kindly\/Sources\/Core\/Sentry\/KindlyErrorReporter.swift",
+      "kind": "IntegerLiteral",
+      "offset": 23172,
+      "length": 1,
+      "value": "2"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/sdk-chat-ios-sources\/sdk-chat-ios-sources\/Kindly\/Sources\/Core\/Sentry\/KindlyErrorReporter.swift",
+      "kind": "IntegerLiteral",
+      "offset": 23201,
+      "length": 1,
+      "value": "3"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/sdk-chat-ios-sources\/sdk-chat-ios-sources\/Kindly\/Sources\/Core\/Sentry\/KindlyErrorReporter.swift",
+      "kind": "IntegerLiteral",
+      "offset": 23235,
+      "length": 1,
+      "value": "4"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/sdk-chat-ios-sources\/sdk-chat-ios-sources\/Kindly\/Sources\/Core\/Sentry\/KindlyErrorReporter.swift",
+      "kind": "IntegerLiteral",
+      "offset": 23247,
+      "length": 1,
+      "value": "5"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/sdk-chat-ios-sources\/sdk-chat-ios-sources\/Kindly\/Sources\/Core\/Sentry\/KindlyErrorReporter.swift",
+      "kind": "IntegerLiteral",
+      "offset": 23259,
+      "length": 1,
+      "value": "6"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/sdk-chat-ios-sources\/sdk-chat-ios-sources\/Kindly\/Sources\/Core\/Sentry\/KindlyErrorReporter.swift",
+      "kind": "IntegerLiteral",
+      "offset": 24489,
+      "length": 2,
+      "value": "16"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/sdk-chat-ios-sources\/sdk-chat-ios-sources\/Kindly\/Sources\/Core\/Sentry\/KindlyErrorReporter.swift",
+      "kind": "IntegerLiteral",
+      "offset": 24764,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/sdk-chat-ios-sources\/sdk-chat-ios-sources\/Kindly\/Sources\/Core\/Sentry\/KindlyErrorReporter.swift",
+      "kind": "IntegerLiteral",
+      "offset": 29723,
       "length": 2,
       "value": "30"
     },
     {
       "filePath": "\/Users\/runner\/work\/sdk-chat-ios-sources\/sdk-chat-ios-sources\/Kindly\/Sources\/Core\/Sentry\/KindlyErrorReporter.swift",
       "kind": "StringLiteral",
-      "offset": 20726,
+      "offset": 31588,
       "length": 30,
       "value": "\"ai.kindly.sdk.error-reporter\""
     },
     {
       "filePath": "\/Users\/runner\/work\/sdk-chat-ios-sources\/sdk-chat-ios-sources\/Kindly\/Sources\/Core\/Sentry\/KindlyErrorReporter.swift",
       "kind": "BooleanLiteral",
-      "offset": 20882,
+      "offset": 31744,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/runner\/work\/sdk-chat-ios-sources\/sdk-chat-ios-sources\/Kindly\/Sources\/Core\/Sentry\/KindlyErrorReporter.swift",
       "kind": "BooleanLiteral",
-      "offset": 20918,
+      "offset": 31780,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/runner\/work\/sdk-chat-ios-sources\/sdk-chat-ios-sources\/Kindly\/Sources\/Core\/Sentry\/KindlyErrorReporter.swift",
       "kind": "BooleanLiteral",
-      "offset": 21102,
+      "offset": 31964,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/runner\/work\/sdk-chat-ios-sources\/sdk-chat-ios-sources\/Kindly\/Sources\/Core\/Sentry\/KindlyErrorReporter.swift",
       "kind": "IntegerLiteral",
-      "offset": 21499,
+      "offset": 32361,
       "length": 2,
       "value": "60"
     },
@@ -30411,28 +30705,28 @@
     {
       "filePath": "\/Users\/runner\/work\/sdk-chat-ios-sources\/sdk-chat-ios-sources\/Kindly\/Sources\/Services\/FeedbackSettings.swift",
       "kind": "StringLiteral",
-      "offset": 3225,
+      "offset": 3925,
       "length": 13,
       "value": "\"enable_step\""
     },
     {
       "filePath": "\/Users\/runner\/work\/sdk-chat-ios-sources\/sdk-chat-ios-sources\/Kindly\/Sources\/Services\/FeedbackSettings.swift",
       "kind": "StringLiteral",
-      "offset": 3268,
+      "offset": 3968,
       "length": 23,
       "value": "\"use_sentiment_buttons\""
     },
     {
       "filePath": "\/Users\/runner\/work\/sdk-chat-ios-sources\/sdk-chat-ios-sources\/Kindly\/Sources\/Services\/FeedbackSettings.swift",
       "kind": "StringLiteral",
-      "offset": 4623,
+      "offset": 5323,
       "length": 13,
       "value": "\"enable_step\""
     },
     {
       "filePath": "\/Users\/runner\/work\/sdk-chat-ios-sources\/sdk-chat-ios-sources\/Kindly\/Sources\/Services\/FeedbackSettings.swift",
       "kind": "IntegerLiteral",
-      "offset": 5940,
+      "offset": 6640,
       "length": 1,
       "value": "3"
     },
@@ -31821,6 +32115,20 @@
       "offset": 288,
       "length": 14,
       "value": "\"channel_name\""
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/sdk-chat-ios-sources\/sdk-chat-ios-sources\/Kindly\/Sources\/Models\/PusherAuthDTO.swift",
+      "kind": "StringLiteral",
+      "offset": 584,
+      "length": 11,
+      "value": "\"socket_id\""
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/sdk-chat-ios-sources\/sdk-chat-ios-sources\/Kindly\/Sources\/Models\/PusherAuthDTO.swift",
+      "kind": "StringLiteral",
+      "offset": 878,
+      "length": 11,
+      "value": "\"user_data\""
     },
     {
       "filePath": "\/Users\/runner\/work\/sdk-chat-ios-sources\/sdk-chat-ios-sources\/Kindly\/Sources\/UI Components\/Cells\/ButtonGroupCell.swift",
@@ -33603,70 +33911,91 @@
     {
       "filePath": "\/Users\/runner\/work\/sdk-chat-ios-sources\/sdk-chat-ios-sources\/Kindly\/Sources\/Core\/Socket\/PusherSocket.swift",
       "kind": "StringLiteral",
-      "offset": 555,
+      "offset": 512,
+      "length": 23,
+      "value": "\"pusher:signin_success\""
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/sdk-chat-ios-sources\/sdk-chat-ios-sources\/Kindly\/Sources\/Core\/Socket\/PusherSocket.swift",
+      "kind": "StringLiteral",
+      "offset": 609,
+      "length": 14,
+      "value": "\"pusher:error\""
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/sdk-chat-ios-sources\/sdk-chat-ios-sources\/Kindly\/Sources\/Core\/Socket\/PusherSocket.swift",
+      "kind": "StringLiteral",
+      "offset": 748,
       "length": 18,
       "value": "\"pusher:subscribe\""
     },
     {
       "filePath": "\/Users\/runner\/work\/sdk-chat-ios-sources\/sdk-chat-ios-sources\/Kindly\/Sources\/Core\/Socket\/PusherSocket.swift",
       "kind": "StringLiteral",
-      "offset": 651,
+      "offset": 844,
       "length": 20,
       "value": "\"pusher:unsubscribe\""
     },
     {
       "filePath": "\/Users\/runner\/work\/sdk-chat-ios-sources\/sdk-chat-ios-sources\/Kindly\/Sources\/Core\/Socket\/PusherSocket.swift",
       "kind": "StringLiteral",
-      "offset": 2817,
+      "offset": 937,
+      "length": 15,
+      "value": "\"pusher:signin\""
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/sdk-chat-ios-sources\/sdk-chat-ios-sources\/Kindly\/Sources\/Core\/Socket\/PusherSocket.swift",
+      "kind": "StringLiteral",
+      "offset": 3656,
       "length": 17,
       "value": "\"Socket (Pusher)\""
     },
     {
       "filePath": "\/Users\/runner\/work\/sdk-chat-ios-sources\/sdk-chat-ios-sources\/Kindly\/Sources\/Core\/Socket\/PusherSocket.swift",
       "kind": "Array",
-      "offset": 2915,
+      "offset": 3754,
       "length": 2,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/runner\/work\/sdk-chat-ios-sources\/sdk-chat-ios-sources\/Kindly\/Sources\/Core\/Socket\/PusherSocket.swift",
       "kind": "BooleanLiteral",
-      "offset": 3110,
+      "offset": 3949,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/runner\/work\/sdk-chat-ios-sources\/sdk-chat-ios-sources\/Kindly\/Sources\/Core\/Socket\/PusherSocket.swift",
       "kind": "BooleanLiteral",
-      "offset": 3254,
+      "offset": 4093,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/runner\/work\/sdk-chat-ios-sources\/sdk-chat-ios-sources\/Kindly\/Sources\/Core\/Socket\/PusherSocket.swift",
       "kind": "Dictionary",
-      "offset": 3502,
+      "offset": 4341,
       "length": 3,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/runner\/work\/sdk-chat-ios-sources\/sdk-chat-ios-sources\/Kindly\/Sources\/Core\/Socket\/PusherSocket.swift",
       "kind": "BooleanLiteral",
-      "offset": 3535,
+      "offset": 4374,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/runner\/work\/sdk-chat-ios-sources\/sdk-chat-ios-sources\/Kindly\/Sources\/Core\/Socket\/PusherSocket.swift",
       "kind": "Dictionary",
-      "offset": 3591,
+      "offset": 4430,
       "length": 3,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/runner\/work\/sdk-chat-ios-sources\/sdk-chat-ios-sources\/Kindly\/Sources\/Core\/Socket\/PusherSocket.swift",
       "kind": "BooleanLiteral",
-      "offset": 3626,
+      "offset": 4465,
       "length": 5,
       "value": "false"
     },
@@ -33687,21 +34016,21 @@
     {
       "filePath": "\/Users\/runner\/work\/sdk-chat-ios-sources\/sdk-chat-ios-sources\/Kindly\/Sources\/Networking\/API.swift",
       "kind": "BooleanLiteral",
-      "offset": 1221,
+      "offset": 1252,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/runner\/work\/sdk-chat-ios-sources\/sdk-chat-ios-sources\/Kindly\/Sources\/Networking\/API.swift",
       "kind": "IntegerLiteral",
-      "offset": 14688,
+      "offset": 15751,
       "length": 2,
       "value": "50"
     },
     {
       "filePath": "\/Users\/runner\/work\/sdk-chat-ios-sources\/sdk-chat-ios-sources\/Kindly\/Sources\/Networking\/API.swift",
       "kind": "IntegerLiteral",
-      "offset": 16854,
+      "offset": 17917,
       "length": 1,
       "value": "2"
     },

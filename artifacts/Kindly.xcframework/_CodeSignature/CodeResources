@@ -26,11 +26,11 @@
 		</data>
 		<key>ios-arm64/Kindly.framework/Kindly</key>
 		<data>
-		Ts9u47+lkpSG46gnTYrgDyt4IxA=
+		otEaoya7y2kf1KCwqxVgGiIOBhw=
 		</data>
 		<key>ios-arm64/Kindly.framework/Modules/Kindly.swiftmodule/arm64-apple-ios.abi.json</key>
 		<data>
-		XkFGwpWwoRjf+//AL4hCaLaPbtQ=
+		EvYYB8aQlmSwVSYvvlI5bn570Vo=
 		</data>
 		<key>ios-arm64/Kindly.framework/Modules/Kindly.swiftmodule/arm64-apple-ios.private.swiftinterface</key>
 		<data>
@@ -50,11 +50,11 @@
 		</data>
 		<key>ios-arm64/Kindly.framework/PrivacyInfo.xcprivacy</key>
 		<data>
-		CexZICe8cDp2OSVDwoeuB2FtkEw=
+		6zwhVbPLadKyxiLvi7BF6mn2X6g=
 		</data>
 		<key>ios-arm64/Kindly.framework/_CodeSignature/CodeResources</key>
 		<data>
-		J3toixU32u/waZajqSRTlCXcBsw=
+		kHvVjbLnc/oyk3+CDBNA1Hc7vEU=
 		</data>
 		<key>ios-arm64_x86_64-simulator/Kindly.framework/Assets.car</key>
 		<data>
@@ -78,11 +78,11 @@
 		</data>
 		<key>ios-arm64_x86_64-simulator/Kindly.framework/Kindly</key>
 		<data>
-		9oZt2ztUmZN2GDs7yz9HDZbm0+Y=
+		28IxgmNw993ZtyzzLX3Ct2yttwI=
 		</data>
 		<key>ios-arm64_x86_64-simulator/Kindly.framework/Modules/Kindly.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<data>
-		Nw7gh91XdWfxSILKZ6P5bvVP5NQ=
+		u4ASYRTKIM5+1/TB07dICgWy1I4=
 		</data>
 		<key>ios-arm64_x86_64-simulator/Kindly.framework/Modules/Kindly.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
@@ -98,7 +98,7 @@
 		</data>
 		<key>ios-arm64_x86_64-simulator/Kindly.framework/Modules/Kindly.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<data>
-		Nw7gh91XdWfxSILKZ6P5bvVP5NQ=
+		u4ASYRTKIM5+1/TB07dICgWy1I4=
 		</data>
 		<key>ios-arm64_x86_64-simulator/Kindly.framework/Modules/Kindly.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
@@ -118,11 +118,11 @@
 		</data>
 		<key>ios-arm64_x86_64-simulator/Kindly.framework/PrivacyInfo.xcprivacy</key>
 		<data>
-		CexZICe8cDp2OSVDwoeuB2FtkEw=
+		6zwhVbPLadKyxiLvi7BF6mn2X6g=
 		</data>
 		<key>ios-arm64_x86_64-simulator/Kindly.framework/_CodeSignature/CodeResources</key>
 		<data>
-		mUyE3va5aEYl/02a5HFtCg2Wb3k=
+		SQP+9sL9drDAzS/5//R3yb0Jqt8=
 		</data>
 	</dict>
 	<key>files2</key>
@@ -166,14 +166,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			cK+ziCPYrixGWqNSLxoWA0KWqkZoe9fbslXrg2PHXWs=
+			T0JTEOzJ955FBXpeM1tfybQgyd1NHHAKddzz0nxZhPA=
 			</data>
 		</dict>
 		<key>ios-arm64/Kindly.framework/Modules/Kindly.swiftmodule/arm64-apple-ios.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			N585NrGxzWr1YEc9eIgR+u3WdaoGw7TBO8dhC8zbETI=
+			LfTm3e3yxKWVmMRz0kTWyYMgirgmjuKqSvJEogEpBWg=
 			</data>
 		</dict>
 		<key>ios-arm64/Kindly.framework/Modules/Kindly.swiftmodule/arm64-apple-ios.private.swiftinterface</key>
@@ -208,14 +208,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			YyEakOUJCThKZwvRUA61DEobh2QFzqiTu2pPsFSzIjY=
+			NuGhx2wLG2iX40FgF896JHuTqARUFdOo5kjkbzjHHZY=
 			</data>
 		</dict>
 		<key>ios-arm64/Kindly.framework/_CodeSignature/CodeResources</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			2YMOZ2eTtHoLgmG+QDVHiZsRq+W41Ss1+DOGkBy4BI0=
+			TnR81IJAyoy1xb86Oi9Gx9InuZc1EKTA92kfS8MNO2A=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/Kindly.framework/Assets.car</key>
@@ -257,14 +257,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			nq3e0mqcGspnlA7xLxvpGgUPwDHrCQ7WuvCDpmuk6Js=
+			I0Uervz/+a0tacCgY8eeFp3nKAik7fBVpIqWxFFIVOc=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/Kindly.framework/Modules/Kindly.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			C5q5Mbx74EpTLQFw9sisSrrA5cmgjDqW4bJYNVzNAOY=
+			WC4ZnBrkRKfXY8gaod3NkH+gB6stQY5cb/aEVumBwNg=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/Kindly.framework/Modules/Kindly.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
@@ -292,7 +292,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			C5q5Mbx74EpTLQFw9sisSrrA5cmgjDqW4bJYNVzNAOY=
+			WC4ZnBrkRKfXY8gaod3NkH+gB6stQY5cb/aEVumBwNg=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/Kindly.framework/Modules/Kindly.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
@@ -327,14 +327,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			YyEakOUJCThKZwvRUA61DEobh2QFzqiTu2pPsFSzIjY=
+			NuGhx2wLG2iX40FgF896JHuTqARUFdOo5kjkbzjHHZY=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/Kindly.framework/_CodeSignature/CodeResources</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			jOBar51loI4NoDJoPTAFx84a7asFzj9jIJUFIjsuTxQ=
+			+mV7s2Pjidmo3ZPCztQVBqPrvFR3sJ7Zb0yO68FYvIA=
 			</data>
 		</dict>
 	</dict>
